@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Research — Md Mominul Haque</title>
-<meta name="description" content="Research threads: explainable medical image segmentation, test-time adaptation for medical imaging, lightweight vision transformers for diagnostic imaging, and vision beyond the clinic — surveillance and geospatial imaging.">
+<meta name="description" content="Research threads: explainable medical image segmentation, test-time adaptation for medical imaging, lightweight vision transformers, person re-identification and multi-person tracking, and multi-domain filtering and geospatial vision.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -27,10 +27,28 @@
 </header>
 
 <section class="hero">
-  <svg class="hero-vessel" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="opacity:0.3;">
-    <path d="M250 20 C 260 90, 230 120, 250 180 C 270 240, 320 250, 340 310" stroke="currentColor" stroke-width="2"/>
-    <path d="M250 180 C 220 210, 160 210, 130 260" stroke="currentColor" stroke-width="1.6"/>
-    <path d="M130 260 C 100 290, 95 330, 70 360" stroke="currentColor" stroke-width="1.2"/>
+  <svg class="hero-vessel" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g class="layer-network">
+      <path d="M150 120 L250 180 L350 140" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+      <path d="M250 180 L300 300 L180 320 Z" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+      <circle cx="150" cy="120" r="4" fill="currentColor"/>
+      <circle cx="350" cy="140" r="4" fill="currentColor"/>
+      <circle cx="300" cy="300" r="4" fill="currentColor"/>
+      <circle cx="180" cy="320" r="4" fill="currentColor"/>
+    </g>
+    <g class="layer-organic">
+      <path d="M250 20 C 260 90, 230 120, 250 180 C 270 240, 320 250, 340 310" stroke="currentColor" stroke-width="2"/>
+      <path d="M250 180 C 220 210, 160 210, 130 260" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M130 260 C 100 290, 95 330, 70 360" stroke="currentColor" stroke-width="1.2"/>
+      <path d="M340 310 C 360 350, 350 380, 380 420" stroke="currentColor" stroke-width="1.4"/>
+      <path d="M250 180 C 260 150, 300 140, 320 100" stroke="currentColor" stroke-width="1.4"/>
+    </g>
+    <g class="layer-vision">
+      <path d="M 120 200 L 100 200 L 100 220" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M 380 180 L 400 180 L 400 200" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M 100 340 L 100 360 L 120 360" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M 400 380 L 400 400 L 380 400" stroke="currentColor" stroke-width="1.5"/>
+    </g>
   </svg>
   <div class="wrap" style="padding-top:52px; padding-bottom:36px;">
     <p class="eyebrow">Research</p>
@@ -43,9 +61,9 @@
     <p class="lede">
       My research sits at the intersection of computer vision, deep learning, and real-world deployment
       constraints: models that are small enough to run where compute is limited, and transparent enough
-      for a domain expert to trust. Medical imaging is where this work runs deepest, but the same
-      lightweight, explainable approach carries over to surveillance and geospatial imaging — the four
-      threads below trace that progression.
+      for a domain expert to trust. Medical imaging is where this work began, and the same lightweight,
+      diagnostic approach now extends into person re-identification, multi-person tracking, surveillance,
+      and geospatial imaging — the five threads below trace that progression.
     </p>
   </section>
 
@@ -53,22 +71,24 @@
     <div class="thread">
       <div>
         <h3>Explainable medical image segmentation</h3>
-        <span class="thread-meta">MVT-Net</span>
+        <span class="thread-meta">MVT-Net · Published &amp; under review</span>
       </div>
       <div>
         <p>
           My MSc thesis introduced MVT-Net, a lightweight hybrid CNN-Transformer for retinal vessel segmentation.
-          The design goal was to combine a Transformer's global context with a CNN's efficiency, while keeping
+          The design goal was to combine a Transformer's global context with a CNN's efficiency while keeping
           the model small enough for practical deployment — and pairing it with explainability methods so that
           a clinician can see which regions of the image drove a given prediction, rather than treating the
-          segmentation as a black box. A follow-up study, now under review, compares MVT-Net with convolutional
-          networks at matched model capacity across four public retinal datasets, to test where the hybrid
-          design actually helps. Published work in this thread includes DAFNet-Res, a hybrid-attentive
-          decoder network with CLAHE-enhanced supervision for retinal vessel segmentation, and ToxoSegFusion,
-          an attention-enhanced dual-backbone architecture for retinal lesion segmentation.
+          segmentation as a black box. A follow-up study, under review at <em>Interdisciplinary Sciences:
+          Computational Life Sciences</em>, evaluates MVT-Net against convolutional baselines at matched
+          model capacity across four public retinal datasets, focusing on thin-vessel recall and evaluation
+          protocol effects. Published work in this thread includes DAFNet-Res (IEEE ICSECS 2025), a
+          hybrid-attentive decoder network with CLAHE-enhanced supervision for retinal vessel segmentation,
+          and ToxoSegFusion (<em>IIUM Engineering Journal</em>, 2026), an attention-enhanced dual-backbone
+          architecture for retinal lesion segmentation.
         </p>
         <div class="links">
-          <a href="publications.html">See related manuscript</a>
+          <a href="publications.html">See related publications →</a>
         </div>
       </div>
     </div>
@@ -91,16 +111,36 @@
     <div class="thread">
       <div>
         <h3>Lightweight vision transformers for diagnostic imaging</h3>
-        <span class="thread-meta">SwinMedNet</span>
+        <span class="thread-meta">SwinMedNet · Published</span>
       </div>
       <div>
         <p>
           A line of work exploring Swin Transformer variants for diagnostic classification tasks — starting with
-          diabetic retinopathy classification on the RetinaMNIST2D dataset — aimed at keeping transformer-based
-          models efficient enough for settings where compute is limited.
+          diabetic retinopathy classification on the RetinaMNIST2D dataset (IEEE ICEEICT 2024) — aimed at
+          keeping transformer-based models efficient enough for settings where compute is limited.
         </p>
         <div class="links">
-          <a href="publications.html">See related manuscript</a>
+          <a href="publications.html">See publication →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="thread">
+      <div>
+        <h3>Person re-identification &amp; multi-person tracking</h3>
+        <span class="thread-meta">Current · ICGHIT &amp; IMED 2027</span>
+      </div>
+      <div>
+        <p>
+          As a Research Scientist at Universiti Teknologi PETRONAS, my current work focuses on person
+          re-identification and multi-object tracking under real-world operational constraints. Two accepted
+          conference papers examine complementary challenges in this area: decision-relevant agentic perception
+          for energy-budgeted multi-person tracking (ICGHIT 2027, Jakarta), and a diagnostic study of
+          long-term person re-identification on AT-USTC analysing how models recognise identities across
+          outfit changes while struggling to generalise to unseen people (IMED 2027, Kuala Lumpur).
+        </p>
+        <div class="links">
+          <a href="publications.html">See accepted papers →</a>
         </div>
       </div>
     </div>
@@ -113,16 +153,16 @@
       <div>
         <p>
           The same lightweight, adaptive design principles extend past medical imaging. My Noise-Space Adaptive
-          Multi-Domain Filtering framework was built as a unified solution for both low-light urban surveillance
-          footage and medical retinal imaging — two domains that share the same underlying problem of noisy,
-          degraded input. A separate line of work applies a lightweight MobileNetV2 U-Net with SCSE attention to
-          multi-class land-cover classification on the DeepGlobe dataset, a geospatial segmentation problem
-          directly relevant to environmental and agricultural monitoring. I'm actively looking to extend this
-          approach further into applied computer vision — image classification, object detection, and
-          monitoring systems for security and agriculture.
+          Multi-Domain Filtering framework (<em>Applied Research</em>, 2026) was built as a unified solution
+          for both low-light urban surveillance footage and medical retinal imaging — two domains sharing the
+          underlying problem of noisy, degraded input. In geospatial vision, LiteUrbanNet — currently under
+          review at <em>Frontiers in Robotics and AI</em> — provides a controlled evaluation of lightweight
+          land-cover segmentation under latency constraints and urban–rural domain shift. I am actively
+          extending this approach further into applied computer vision, including classification, object
+          detection, and monitoring systems for security and agriculture.
         </p>
         <div class="links">
-          <a href="publications.html">See related manuscripts</a>
+          <a href="publications.html">See related publications →</a>
         </div>
       </div>
     </div>
