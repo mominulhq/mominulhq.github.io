@@ -3,8 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A0F1E">
 <title>Research — Md Mominul Haque</title>
-<meta name="description" content="Research threads: explainable medical image segmentation, test-time adaptation for medical imaging, lightweight vision transformers, person re-identification and multi-person tracking, and multi-domain filtering and geospatial vision.">
+<meta name="description" content="Research threads: explainable medical image segmentation, person re-identification and multi-person tracking, multi-domain adaptive filtering, geospatial land-cover segmentation, lightweight vision transformers, and test-time adaptation.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0F1E'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='28' fill='%23C6A15B'%3EMH%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Research — Md Mominul Haque">
+<meta property="og:description" content="Six active and published computer vision research threads from medical imaging to tracking and geospatial vision.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mominulhq.github.io/research.html">
+<meta property="og:image" content="https://mominulhq.github.io/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
@@ -26,7 +33,7 @@
   </div>
 </header>
 
-<section class="hero">
+<section class="hero hero-sub">
   <svg class="hero-vessel" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <g class="layer-network">
       <path d="M150 120 L250 180 L350 140" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
@@ -50,9 +57,9 @@
       <path d="M 400 380 L 400 400 L 380 400" stroke="currentColor" stroke-width="1.5"/>
     </g>
   </svg>
-  <div class="wrap" style="padding-top:52px; padding-bottom:36px;">
+  <div class="wrap">
     <p class="eyebrow">Research</p>
-    <h1 class="name" style="font-size:clamp(1.9rem,4vw,2.6rem);">What I work on</h1>
+    <h1 class="name">What I work on</h1>
   </div>
 </section>
 
@@ -60,15 +67,21 @@
   <section class="block wrap">
     <p class="lede">
       My research sits at the intersection of computer vision, deep learning, and real-world deployment
-      constraints: models that are small enough to run where compute is limited, and transparent enough
-      for a domain expert to trust. Medical imaging is where this work began, and the same lightweight,
-      diagnostic approach now extends into person re-identification, multi-person tracking, surveillance,
-      and geospatial imaging — the five threads below trace that progression.
+      constraints: models compact enough to run under limited compute, robust under domain shift, and
+      transparent enough for a domain expert to trust.
     </p>
+    <nav class="jump-nav" aria-label="Research threads">
+      <a href="#mvt-net">MVT-Net</a>
+      <a href="#reid-tracking">Re-ID &amp; Tracking</a>
+      <a href="#mdaf">MDAF++</a>
+      <a href="#liteurbannet">LiteUrbanNet</a>
+      <a href="#swinmednet">SwinMedNet</a>
+      <a href="#tta">Test-time adaptation</a>
+    </nav>
   </section>
 
   <section class="block wrap">
-    <div class="thread">
+    <div class="thread" id="mvt-net">
       <div>
         <h3>Explainable medical image segmentation</h3>
         <span class="thread-meta">MVT-Net · Published &amp; under review</span>
@@ -76,94 +89,128 @@
       <div>
         <p>
           My MSc thesis introduced MVT-Net, a lightweight hybrid CNN-Transformer for retinal vessel segmentation.
-          The design goal was to combine a Transformer's global context with a CNN's efficiency while keeping
-          the model small enough for practical deployment — and pairing it with explainability methods so that
-          a clinician can see which regions of the image drove a given prediction, rather than treating the
-          segmentation as a black box. A follow-up study, under review at <em>Interdisciplinary Sciences:
-          Computational Life Sciences</em>, evaluates MVT-Net against convolutional baselines at matched
-          model capacity across four public retinal datasets, focusing on thin-vessel recall and evaluation
-          protocol effects. Published work in this thread includes DAFNet-Res (IEEE ICSECS 2025), a
-          hybrid-attentive decoder network with CLAHE-enhanced supervision for retinal vessel segmentation,
-          and ToxoSegFusion (<em>IIUM Engineering Journal</em>, 2026), an attention-enhanced dual-backbone
-          architecture for retinal lesion segmentation.
+          The design pairs a Transformer's global context with a CNN's efficiency while staying small enough for
+          practical deployment, combined with explainability methods so clinicians can inspect which regions drove
+          a prediction. A follow-up study, under review at <em>Interdisciplinary Sciences: Computational Life
+          Sciences</em>, compares MVT-Net against convolutional baselines at matched capacity across DRIVE, STARE,
+          CHASE_DB1, and HRF — analysing thin-vessel recall and evaluation protocol effects. Related published
+          work includes DAFNet-Res (IEEE ICSECS 2025) and ToxoSegFusion (<em>IIUM Engineering Journal</em>, 2026).
         </p>
+        <!-- OPTIONAL FIGURE: Save teaser as assets/figures/mvt-net.png (1200×420 recommended), then remove comment tags
+        <figure class="research-fig">
+          <img src="assets/figures/mvt-net.png" alt="MVT-Net retinal vessel segmentation pipeline and Grad-CAM++ visualization" loading="lazy">
+          <figcaption>Fig. 1 — MVT-Net qualitative comparison on retinal fundus imagery (input, ground truth, prediction, and attribution map).</figcaption>
+        </figure>
+        -->
         <div class="links">
-          <a href="publications.html">See related publications →</a>
+          <a href="https://github.com/mominulhq/MVT-Net-updated" target="_blank" rel="noopener noreferrer">Code (GitHub) →</a>
+          <a href="publications.html#accepted">See related publications →</a>
         </div>
       </div>
     </div>
 
-    <div class="thread">
-      <div>
-        <h3>Test-time adaptation for medical imaging</h3>
-        <span class="thread-meta">In progress</span>
-      </div>
-      <div>
-        <p>
-          Segmentation models trained on one imaging site or device often degrade when the input distribution
-          shifts — a different probe, a noisier scan, a different patient population. This thread develops
-          test-time adaptation techniques for echocardiographic segmentation, evaluated on public benchmarks
-          including CAMUS and EchoNet-Dynamic, that let a model adjust to shifted inputs without full retraining.
-        </p>
-      </div>
-    </div>
-
-    <div class="thread">
-      <div>
-        <h3>Lightweight vision transformers for diagnostic imaging</h3>
-        <span class="thread-meta">SwinMedNet · Published</span>
-      </div>
-      <div>
-        <p>
-          A line of work exploring Swin Transformer variants for diagnostic classification tasks — starting with
-          diabetic retinopathy classification on the RetinaMNIST2D dataset (IEEE ICEEICT 2024) — aimed at
-          keeping transformer-based models efficient enough for settings where compute is limited.
-        </p>
-        <div class="links">
-          <a href="publications.html">See publication →</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="thread">
+    <div class="thread" id="reid-tracking">
       <div>
         <h3>Person re-identification &amp; multi-person tracking</h3>
         <span class="thread-meta">Current · ICGHIT &amp; IMED 2027</span>
       </div>
       <div>
         <p>
-          As a Research Scientist at Universiti Teknologi PETRONAS, my current work focuses on person
-          re-identification and multi-object tracking under real-world operational constraints. Two accepted
-          conference papers examine complementary challenges in this area: decision-relevant agentic perception
-          for energy-budgeted multi-person tracking (ICGHIT 2027, Jakarta), and a diagnostic study of
-          long-term person re-identification on AT-USTC analysing how models recognise identities across
-          outfit changes while struggling to generalise to unseen people (IMED 2027, Kuala Lumpur).
+          As a Research Scientist at Universiti Teknologi PETRONAS, my current work focuses on person re-identification and multi-object tracking under operational constraints. Two accepted conference
+          papers address complementary bottlenecks: decision-relevant agentic perception for energy-budgeted multi-person tracking (ICGHIT 2027, Jakarta), and a diagnostic study of long-term person
+          re-identification on AT-USTC investigating why models recognise identities across outfit changes yet struggle to generalise to unseen people (IMED 2027, Kuala Lumpur).
         </p>
+        <!-- OPTIONAL FIGURE: Save teaser as assets/figures/tracking-reid.png, then remove comment tags
+        <figure class="research-fig">
+          <img src="assets/figures/tracking-reid.png" alt="Energy-budgeted agentic perception framework for multi-person tracking" loading="lazy">
+          <figcaption>Fig. 2 — Overview of decision-relevant agentic perception for energy-budgeted multi-person tracking (ICGHIT 2027).</figcaption>
+        </figure>
+        -->
         <div class="links">
-          <a href="publications.html">See accepted papers →</a>
+          <a href="publications.html#accepted">See accepted papers →</a>
         </div>
       </div>
     </div>
 
-    <div class="thread">
+    <div class="thread" id="mdaf">
       <div>
-        <h3>Vision beyond the clinic</h3>
-        <span class="thread-meta">Surveillance &amp; geospatial</span>
+        <h3>Multi-domain adaptive filtering</h3>
+        <span class="thread-meta">MDAF++ · Applied Research, 2026</span>
       </div>
       <div>
         <p>
-          The same lightweight, adaptive design principles extend past medical imaging. My Noise-Space Adaptive
-          Multi-Domain Filtering framework (<em>Applied Research</em>, 2026) was built as a unified solution
-          for both low-light urban surveillance footage and medical retinal imaging — two domains sharing the
-          underlying problem of noisy, degraded input. In geospatial vision, LiteUrbanNet — currently under
-          review at <em>Frontiers in Robotics and AI</em> — provides a controlled evaluation of lightweight
-          land-cover segmentation under latency constraints and urban–rural domain shift. I am actively
-          extending this approach further into applied computer vision, including classification, object
-          detection, and monitoring systems for security and agriculture.
+          Noise-Space Adaptive Multi-Domain Filtering (MDAF++) unifies restoration across two seemingly distant
+          problems — low-light urban surveillance footage and medical retinal imaging — that share the same
+          underlying challenge of degraded, noisy input signals. Published in <em>Applied Research</em> (Wiley,
+          SJR Q2), the framework adapts filtering directly in noise space to improve downstream perception quality.
+        </p>
+        <!-- OPTIONAL FIGURE: Save side-by-side comparison as assets/figures/mdaf-demo.png, then remove comment tags
+        <figure class="research-fig">
+          <img src="assets/figures/mdaf-demo.png" alt="Before and after denoising using MDAF++ on low-light surveillance and retinal frames" loading="lazy">
+          <figcaption>Fig. 3 — Side-by-side restoration on degraded low-light surveillance and retinal fundus samples (MDAF++).</figcaption>
+        </figure>
+        -->
+        <div class="links">
+          <a href="https://doi.org/10.1002/appl.70106" target="_blank" rel="noopener noreferrer">DOI →</a>
+          <a href="publications.html#published">See publication →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="thread" id="liteurbannet">
+      <div>
+        <h3>Lightweight geospatial vision</h3>
+        <span class="thread-meta">LiteUrbanNet · Under review</span>
+      </div>
+      <div>
+        <p>
+          LiteUrbanNet — under review at <em>Frontiers in Robotics and AI</em> (Robot Vision and Artificial
+          Perception) — evaluates compact land-cover segmentation models under explicit latency constraints and
+          urban–rural domain shift, addressing deployment needs across remote sensing, environmental monitoring,
+          and applied geospatial AI.
+        </p>
+        <!-- OPTIONAL FIGURE: Save teaser as assets/figures/liteurbannet.png, then remove comment tags
+        <figure class="research-fig">
+          <img src="assets/figures/liteurbannet.png" alt="LiteUrbanNet land-cover segmentation across urban and rural domain shift" loading="lazy">
+          <figcaption>Fig. 4 — LiteUrbanNet segmentation outputs and latency–accuracy trade-off under urban–rural shift.</figcaption>
+        </figure>
+        -->
+        <div class="links">
+          <a href="publications.html#accepted">See manuscript details →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="thread" id="swinmednet">
+      <div>
+        <h3>Lightweight vision transformers for diagnostics</h3>
+        <span class="thread-meta">SwinMedNet · Published</span>
+      </div>
+      <div>
+        <p>
+          A line of work exploring Swin Transformer variants for diagnostic classification — starting with diabetic
+          retinopathy grading on RetinaMNIST2D (IEEE ICEEICT 2024) — focused on keeping hierarchical transformer
+          architectures practical in compute-constrained environments.
         </p>
         <div class="links">
-          <a href="publications.html">See related publications →</a>
+          <a href="https://doi.org/10.1109/ICEEICT62016.2024.10534544" target="_blank" rel="noopener noreferrer">DOI →</a>
+          <a href="publications.html#published">See publication →</a>
         </div>
+      </div>
+    </div>
+
+    <div class="thread" id="tta">
+      <div>
+        <h3>Test-time adaptation for medical imaging</h3>
+        <span class="thread-meta">In progress</span>
+      </div>
+      <div>
+        <p>
+          Segmentation models trained on one imaging site or device frequently degrade when the input distribution
+          shifts — a different probe, noisier scan, or new patient cohort. This ongoing thread explores test-time
+          adaptation for echocardiographic segmentation on public benchmarks including CAMUS and EchoNet-Dynamic,
+          enabling models to adapt at inference time without full retraining.
+        </p>
       </div>
     </div>
   </section>
@@ -172,7 +219,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>&copy; 2026 Md Mominul Haque</span>
-    <span>Seri Iskandar, Perak, Malaysia</span>
+    <span><a href="mailto:md_24004641@utp.edu.my">md_24004641@utp.edu.my</a> &middot; Seri Iskandar, Perak, Malaysia</span>
   </div>
 </footer>
 
