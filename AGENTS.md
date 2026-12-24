@@ -17,6 +17,10 @@ ALL matching updates across the repository in one pass so no page goes out of sy
 
 ## Update Cascade Rules
 
+### Availability for mentorship, consulting, or volunteering
+- If availability for paid mentorship, consulting, or volunteering changes, update both
+  `contact.html#mentorship` and the corresponding link or line on `index.html`.
+
 ### 1. New paper submitted (Under review)
 - `publications.html`: Add `<div class="pub" data-status="review">` under `#accepted`
   with `<span class="status-chip review">Under review</span>` (plus code link if given).
