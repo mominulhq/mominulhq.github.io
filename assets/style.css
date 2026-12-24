@@ -1329,3 +1329,69 @@ table.cv-table th {
     text-decoration: none;
   }
 }
+
+
+/* ============================================================
+   Alignment & Responsive Justification Fix
+   ============================================================ */
+
+/* 1. Align header left/right edges with hero, main content, and footer */
+.site-header .wrap {
+  max-width: var(--max-w);
+}
+
+/* 2. Remove the right-side gap on intro / summary paragraphs */
+p.lede {
+  max-width: 100%;
+}
+
+/* 3. Flush the rightmost metric cell with the right edge on desktop */
+.metric-item:last-child {
+  padding-right: 0;
+}
+
+/* 4. Justify body text on tablets & desktops (titles stay left-aligned) */
+p.lede,
+.card p,
+.thread p,
+.pub .pub-meta,
+table.cv-table td,
+ul.news-list li > span:last-child,
+ul.highlights li > span:last-child {
+  text-align: justify;
+  text-justify: inter-word;
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
+  hyphens: auto;
+  text-wrap: normal;
+}
+
+/* Keep headings, publication titles, and hero tagline clean (never stretched) */
+h1,
+h2,
+h3,
+.pub .pub-title,
+.tagline {
+  text-align: left;
+}
+
+/* 5. Clean alignment on phones (<= 640px) to avoid wide gaps between words */
+@media (max-width: 640px) {
+  p.lede,
+  .card p,
+  .thread p,
+  .pub .pub-meta,
+  table.cv-table td,
+  ul.news-list li > span:last-child,
+  ul.highlights li > span:last-child {
+    text-align: left;
+    -webkit-hyphens: none;
+    -ms-hyphens: none;
+    hyphens: none;
+  }
+
+  /* Keep stacked metric items evenly aligned inside mobile margins */
+  .metric-item:first-child {
+    padding-left: 0;
+  }
+}
