@@ -1268,6 +1268,53 @@ table.cv-table th {
   margin-bottom: 4px;
 }
 
+.contact-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.contact-card-heading .label {
+  margin-bottom: 0;
+}
+
+.contact-card-heading .contact-icon {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: rgba(19, 28, 51, 0.7);
+  transition: color 0.2s ease;
+}
+
+.contact-link-linkedin:hover .contact-icon {
+  color: #0A66C2;
+}
+
+.contact-link-scholar:hover .contact-icon {
+  color: #4285F4;
+}
+
+.contact-link-orcid:hover .contact-icon {
+  color: #A6CE39;
+}
+
+.contact-link-github:hover .contact-icon {
+  color: #181717;
+}
+
+.contact-link-researchgate:hover .contact-icon {
+  color: #00CCBB;
+}
+
+.contact-link-booking .contact-icon {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contact-link-booking:hover .contact-icon {
+  color: #FFFFFF;
+}
+
 .contact-text .value {
   font-family: var(--font-body);
   font-size: 0.96rem;
