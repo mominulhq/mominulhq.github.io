@@ -25,7 +25,7 @@ every relevant update across the site in one pass so the pages remain consistent
   cards as appropriate.
 - `cv.html`: Update the Publications summary and `Last updated:` date.
 - For a publication update, verify exact counts: 7 published, 2 accepted, and
-  1 under review (10 total), unless the user provides new status information.
+  2 under review (11 total), unless the user provides new status information.
 
 ### Award, recognition, service, or reviewer role
 - `cv.html`: Add the new item at the top of Awards & Service and update
