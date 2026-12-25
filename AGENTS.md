@@ -1,72 +1,57 @@
 # Portfolio Maintenance Rules — mominulhq.github.io
 
-This is a static HTML academic portfolio hosted on GitHub Pages.
-Whenever the user gives an update (paper submitted/accepted/published, award,
-new role, project, skill, certification, link, or availability change), apply
-ALL matching updates across the repository in one pass so no page goes out of sync.
+This is a static three-page academic portfolio hosted on GitHub Pages. Apply
+every relevant update across the site in one pass so the pages remain consistent.
 
 ## Hard Rules
-- Public website email is strictly `md_24004641@utp.edu.my`. NEVER add
-  `mdmominulhq@outlook.com`, `mdmominulhq@gmail.com`, or co-author emails to any file.
+- The only public email allowed is `md_24004641@utp.edu.my`. Never add personal
+  email addresses or co-author emails to any file.
+- Never add `Co-authored-by` commit trailers.
 - Keep `assets/style.css` design tokens, classes, and alignment rules intact.
-- Always bold `<strong>M.M. Haque</strong>` in author lists on `publications.html`.
-- Keep consistent labels (`Research Interests`, `Accepted`, `Under review`).
-- Never invent DOIs, page numbers, volume/issue numbers, rankings, or dates.
-  If a field is missing, ask the user before adding it.
-- Always remind the user if `cv.pdf` needs re-exporting.
+- Always bold `<strong>M.M. Haque</strong>` in publication author lists on `research.html`.
+- Keep labels consistent (`Research Interests`, `Accepted`, `Under review`).
+- Never invent DOIs, page numbers, volume/issue numbers, rankings, or dates. Ask
+  the user if publication metadata is missing.
+- Preserve any future Google Search Console or analytics snippets during edits.
+- Remind the user when `cv.pdf` needs re-exporting.
 
-## Update Cascade Rules
+## Three-Page Update Cascade
 
-### Availability for mentorship, consulting, or volunteering
-- If availability for paid mentorship, consulting, or volunteering changes, update both
-  `contact.html#mentorship` and the corresponding link or line on `index.html`.
+### Publication submitted, accepted, or published
+- `research.html`: Update the entry in `#publications`, status/year attributes,
+  verified metadata, links, year grouping, filter counts, page summary, and
+  social description. Keep BibTeX metadata verified.
+- `index.html`: Update metrics, About, Highlights, News, and featured research
+  cards as appropriate.
+- `cv.html`: Update the Publications summary and `Last updated:` date.
+- For a publication update, verify exact counts: 7 published, 2 accepted, and
+  1 under review (10 total), unless the user provides new status information.
 
-### 1. New paper submitted (Under review)
-- `publications.html`: Add `<div class="pub" data-status="review">` under `#accepted`
-  with `<span class="status-chip review">Under review</span>` (plus code link if given).
-  Update `.tagline`, `.filter-bar` counts, and `og:description`.
-- `index.html`: Update `.metrics-grid`, `About`, and `Highlights` counts.
-- `cv.html`: Update `Publications` summary paragraph and `Last updated:` date.
+### Award, recognition, service, or reviewer role
+- `cv.html`: Add the new item at the top of Awards & Service and update
+  `Last updated:`.
+- `index.html`: Update News, Highlights, and metrics if applicable.
 
-### 2. Paper accepted
-- `publications.html`: Update/add entry with `data-status="accepted"` and
-  `<span class="status-chip accepted">Accepted</span>` (note `(to be presented)`
-  for conferences awaiting presentation). Update `.tagline`, `.filter-bar`, and `og:description`.
-- `index.html`: Update `.metrics-grid`, `About`, `Highlights`, prepend to `.news-list`
-  (keep latest 4–5 items), and update matching `.grid-2` card metadata if featured.
-- `research.html`: Update the matching `#id` thread (or add a new thread + `.jump-nav` link).
-- `cv.html`: Update `Publications` summary paragraph and `Last updated:` date.
+### Position, affiliation, degree, or PhD status
+- `index.html`: Update the status pill, About, News, Highlights, and description.
+- `cv.html`: Update Experience or Education and `Last updated:`.
+- `research.html`: Update affiliation wording where present.
+- Remind the user to confirm whether the institutional email or footer location
+  should change.
 
-### 3. Paper published (DOI / volume / pages available)
-- `publications.html`: Move entry into `#published` under the exact
-  `<p class="pub-year" data-year="YYYY">YYYY</p>` heading (newest year on top).
-  Set `data-status="published" data-year="YYYY"`, remove status chip, add DOI/code links,
-  and add a `<details class="bibtex">` block with copy button using only verified metadata.
-  Update `.tagline`, `.filter-bar`, and `og:description`.
-- `index.html`: Update `.metrics-grid`, prepend to `.news-list`, update `About`,
-  `Highlights`, and matching `.grid-2` card tag/venue.
-- `research.html`: Update matching thread and add DOI link.
-- `cv.html`: Update `Publications` summary paragraph and `Last updated:` date.
+### Mentorship, consulting, or volunteering availability
+- Update both `cv.html#mentorship` and the corresponding link or line on
+  `index.html`.
 
-### 4. New award, recognition, or service/reviewer role
-- `cv.html`: Add row at the top of `#awards` (newest first) and update `Last updated:`.
-- `index.html`: Prepend to `.news-list`, update `Highlights`, and update `.metrics-grid` if applicable.
+### Project, skill, or certification
+- Add it to the appropriate CV section in `cv.html`, with a non-empty category
+  label, and update `Last updated:`.
 
-### 5. New position, affiliation, degree, or PhD status change
-- `index.html`: Update `.status-pill`, `About`, `.news-list`, `Highlights`, and `<meta name="description">`.
-- `cv.html`: Update `Experience` or `Education` and `Last updated:`.
-- `research.html`: Update affiliation wording if mentioned.
-- `contact.html`: Update hero `.tagline`, `<meta name="description">`, and `og:description`.
-- Remind the user if `md_24004641@utp.edu.my` or the footer location should change.
-
-### 6. New project, skill, or certification
-- `cv.html`: Add under `Selected Projects`, `Technical Skills`, or `Certifications`
-  with a short category label in `<th>` (never leave `<th></th>` empty). Update `Last updated:`.
-
-## Final Checks Before Finishing
-1. Count every `.pub` by `data-status` in `publications.html` and verify exact matches in
-   `.filter-bar`, `.tagline`, `og:description`, `index.html` (`.metrics-grid`, `About`,
-   `Highlights`), and `cv.html` (`Publications` summary).
-2. Confirm every `.pub` sits under the right `.pub-year` heading.
-3. Confirm neither `mdmominulhq@outlook.com` nor `mdmominulhq@gmail.com` appears in any file.
-4. Summarize every file changed and note if `cv.pdf` should be re-exported.
+## Final Checks
+1. Verify publication statuses, totals, year headings, and all matching counts
+   across `research.html`, `index.html`, and `cv.html`.
+2. Confirm only the institutional email is present and no personal or co-author
+   email has been added.
+3. Confirm no rejected manuscript is described as active.
+4. Update `<lastmod>` in `sitemap.xml` after major edits.
+5. Summarize changed files and remind the user if `cv.pdf` needs re-exporting.

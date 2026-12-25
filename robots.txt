@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mominulhq.github.io/sitemap.xml
+Sitemap: https://mominulhq.github.io/sitemap.txt

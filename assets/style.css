@@ -1395,3 +1395,53 @@ h3,
     padding-left: 0;
   }
 }
+
+#threads,
+#publications,
+#mentorship,
+#contact {
+  scroll-margin-top: 90px;
+}
+
+.cv-action-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.calendar-actions {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.booking-note {
+  margin: 0;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.footer-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 540px) {
+  .cv-action-bar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .cv-action-bar > a {
+    justify-content: center;
+  }
+
+  .calendar-actions > a {
+    text-align: center;
+  }
+}
