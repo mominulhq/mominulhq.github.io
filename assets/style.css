@@ -1146,6 +1146,7 @@ table.cv-table th {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   margin-top: 20px;
+  grid-auto-rows: 1fr;
 }
 
 .contact-banners {
@@ -1155,7 +1156,7 @@ table.cv-table th {
 
 .contact-banner {
   border: 1px solid rgba(14, 107, 87, 0.35);
-  background: linear-gradient(135deg, #FFFFFF 0%, #FBF9F2 100%);
+  background: #FFFFFF;
   border-radius: var(--radius);
   padding: 20px 22px;
   box-shadow: var(--shadow-card);
@@ -1204,13 +1205,34 @@ table.cv-table th {
   gap: 16px;
   min-width: 0;
   box-shadow: var(--shadow-card);
-  transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
 }
 
 .contact-link:hover {
   border-color: var(--jade);
   box-shadow: var(--shadow-card-hover);
   transform: translateY(-2px);
+}
+
+.contact-link-booking,
+.contact-link-booking:hover {
+  background: var(--jade);
+  border-color: var(--jade);
+  color: #FFFFFF;
+}
+
+.contact-link-booking .contact-text .label {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.contact-link-booking .contact-text .value,
+.contact-link-booking:hover .contact-text .value {
+  color: #FFFFFF;
+}
+
+.contact-link-booking:hover {
+  background: var(--jade-deep);
+  border-color: var(--jade-deep);
 }
 
 .contact-link .icon {
@@ -1395,10 +1417,12 @@ h3,
 }
 
 .booking-note {
-  margin: 0;
+  max-width: 72ch;
+  margin: 16px auto 0;
   color: var(--text-muted);
   font-size: 0.82rem;
   line-height: 1.6;
+  text-align: center;
 }
 
 .footer-nav {
