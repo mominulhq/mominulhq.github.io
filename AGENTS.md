@@ -40,7 +40,8 @@ every relevant update across the site in one pass so the pages remain consistent
   should change.
 
 ### Mentorship, consulting, or volunteering availability
-- Update both `cv.html#mentorship` and the corresponding link or line on
+- Update the advisory, CS/AI project mentoring, collaboration, and volunteering
+  services in `cv.html#mentorship` and the corresponding availability line on
   `index.html`.
 
 ### Project, skill, or certification

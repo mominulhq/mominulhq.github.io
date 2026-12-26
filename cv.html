@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0A0F1E">
 <title>CV &amp; Contact — Md Mominul Haque</title>
-<meta name="description" content="CV and contact for Md Mominul Haque, UTP Research Scientist: education, awards, mentorship, collaborations, academic links, and Google Calendar booking.">
+<meta name="description" content="CV and contact for Md Mominul Haque, UTP Research Scientist: education, awards, research and thesis advisory, CS and AI project mentoring, collaboration, and community service.">
 <link rel="canonical" href="https://mominulhq.github.io/cv.html">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0F1E'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='600' font-size='28' fill='%23C6A15B'%3EMH%3C/text%3E%3C/svg%3E">
 <meta property="og:title" content="CV &amp; Contact — Md Mominul Haque">
@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://mominulhq.github.io/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="stylesheet" href="assets/style.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,8 +41,17 @@
     {
       "@type": "Service",
       "@id": "https://mominulhq.github.io/cv.html#mentorship-service",
-      "name": "Paid Research Mentorship & Technical Advisory",
-      "description": "One-on-one advisory and review for students and early-career researchers in computer vision, PyTorch deep learning, medical imaging, experimental design, model debugging, and manuscript or LaTeX feedback.",
+      "name": "Research & Thesis Advisory (1-on-1)",
+      "description": "Research design, ablation and evaluation planning, manuscript and LaTeX feedback, and graduate school or PhD application guidance. Advisory and review only; scope and consulting terms are confirmed by email.",
+      "provider": {
+        "@id": "https://mominulhq.github.io/cv.html#person"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://mominulhq.github.io/cv.html#cs-ai-project-mentoring-service",
+      "name": "CS & AI Project Mentoring (1-on-1)",
+      "description": "Guidance for Computer Science, IT, and AI students on Final-Year Projects and capstones, Python and PyTorch pipelines, computer vision and ML model training and debugging, Git/GitHub workflows, codebase reviews, and technical documentation. Mentoring and feedback only.",
       "provider": {
         "@id": "https://mominulhq.github.io/cv.html#person"
       }
@@ -50,8 +59,8 @@
     {
       "@type": "Service",
       "@id": "https://mominulhq.github.io/cv.html#research-collaboration-service",
-      "name": "Research Collaboration & Reviewing",
-      "description": "Joint research projects, benchmark evaluations, dataset collaborations, and peer-review invitations in computer vision, explainable AI, tracking and person re-identification, and medical or geospatial imaging.",
+      "name": "Research Collaboration & Peer Review",
+      "description": "Joint research projects, benchmark studies, dataset evaluations, and peer-review invitations in computer vision, explainable AI, tracking and person re-identification, and medical or multispectral imaging.",
       "provider": {
         "@id": "https://mominulhq.github.io/cv.html#person"
       }
@@ -67,12 +76,18 @@
     },
     {
       "@type": "OfferCatalog",
-      "name": "Mentorship, Collaboration & Community Service",
+      "name": "Research, Project & Advisory Services",
       "itemListElement": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@id": "https://mominulhq.github.io/cv.html#mentorship-service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://mominulhq.github.io/cv.html#cs-ai-project-mentoring-service"
           }
         },
         {
@@ -102,8 +117,7 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="research.html">Research</a></li>
-        <li><a href="cv.html" aria-current="page">CV</a></li>
-        <li><a href="cv.html#contact">Contact</a></li>
+        <li><a href="cv.html" aria-current="page">CV &amp; Contact</a></li>
       </ul>
     </nav>
   </div>
@@ -157,7 +171,8 @@
       <tr>
         <th>2018–2023</th>
         <td><strong>BSc, Computer Science &amp; Engineering</strong> — Stamford University Bangladesh, Dhaka<br>
-        CGPA 3.80/4.00, top 5% of class. Undergraduate thesis: &ldquo;Attention-based Long-term Recurrent Convolutional Network for Physiotherapy Exercise Classification.&rdquo;</td>
+        CGPA 3.80/4.00, top 5% of class. Undergraduate thesis: &ldquo;Attention-based Long-term Recurrent Convolutional Network for Physiotherapy Exercise Classification.&rdquo;
+        Supervised by <a href="https://fse.ewubd.edu/computer-science-engineering/faculty-view/tauhid.iqbal" target="_blank" rel="noopener">Dr. Md Tauhid bin Iqbal</a>, East West University.</td>
       </tr>
     </table>
   </section>
@@ -235,18 +250,22 @@
 
   <section class="block wrap" id="mentorship" style="scroll-margin-top: 90px;">
     <div class="section-head"><h2 class="section-title">Mentorship, Collaboration &amp; Volunteering</h2></div>
-    <div class="grid-3">
+    <div class="grid-2 mentorship-grid">
       <article class="card">
-        <h3>Paid Research Mentorship &amp; Technical Advisory</h3>
-        <p>One-on-one guidance for students and early-career researchers in computer vision, PyTorch deep learning, medical imaging, experimental design, model debugging, and manuscript or LaTeX feedback. Advisory and review only; scope and fee discussed by email.</p>
+        <h3>Research &amp; Thesis Advisory (1-on-1)</h3>
+        <p>Research design, ablation and evaluation planning, manuscript and LaTeX feedback, and graduate school or PhD application guidance. Advisory and review only.</p>
       </article>
       <article class="card">
-        <h3>Research Collaboration &amp; Reviewing</h3>
-        <p>Open to joint research projects, benchmark evaluations, dataset collaborations, and peer-review invitations in computer vision, explainable AI, tracking and person re-identification, and medical or geospatial imaging.</p>
+        <h3>CS &amp; AI Project Mentoring (1-on-1)</h3>
+        <p>Guidance for Computer Science, IT, and AI students on Final-Year Projects (FYP) and capstones, Python and PyTorch pipelines, computer vision and ML model training or debugging, Git/GitHub workflows, codebase reviews, and technical documentation. Mentoring and feedback only.</p>
+      </article>
+      <article class="card">
+        <h3>Research Collaboration &amp; Peer Review</h3>
+        <p>Open to joint research projects, benchmark studies, dataset evaluations, and peer-review invitations in computer vision, explainable AI, tracking and person re-identification, and medical or multispectral imaging.</p>
       </article>
       <article class="card">
         <h3>Volunteering &amp; Community Service</h3>
-        <p>Available selectively for student mentoring, workshop and conference volunteering, technical talks, and open-source or academic community initiatives.</p>
+        <p>Available selectively for student mentoring, guest talks and workshops, conference volunteering, and open-source academic community initiatives.</p>
       </article>
     </div>
   </section>
@@ -339,7 +358,7 @@
         </span>
       </a>
     </div>
-    <p class="booking-note">30-min Research &amp; Mentorship Call — slots automatically convert to your local time zone. For paid mentorship, scope and fee are confirmed by email before finalizing.</p>
+    <p class="booking-note">30-min Research, Project &amp; Advisory Call — slots automatically convert to your local time zone. For private mentorship or technical advisory, scope and consulting terms are confirmed by email before finalizing.</p>
   </section>
 </main>
 
@@ -348,7 +367,7 @@
     <span>&copy; 2026 Md Mominul Haque</span>
     <span><a href="mailto:md_24004641@utp.edu.my">md_24004641@utp.edu.my</a> &middot; Seri Iskandar, Perak, Malaysia</span>
     <nav class="footer-nav" aria-label="Footer">
-      <a href="index.html">Home</a> | <a href="research.html">Research</a> | <a href="cv.html">CV</a> | <a href="cv.html#contact">Contact</a>
+      <a href="index.html">Home</a> | <a href="research.html">Research</a> | <a href="cv.html">CV &amp; Contact</a>
     </nav>
   </div>
 </footer>
