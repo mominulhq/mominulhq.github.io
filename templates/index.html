@@ -1,0 +1,45 @@
+<section class="hero">
+  <div class="hero-portrait">
+    <img src="/assets/img/portrait-1240.webp" srcset="/assets/img/portrait-720.webp 720w, /assets/img/portrait-1240.webp 1240w, /assets/img/portrait-1660.webp 1660w" sizes="(max-width: 576px) 100vw, (max-width: 1100px) and (orientation: portrait) 576px, 832px" width="1240" height="1073" alt="Portrait of {{name}}, computer vision researcher" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>{{name}}</h1>
+      <p class="hero-role">{{role}}, {{affiliation}}</p>
+      <p class="hero-statement">I work on computer vision that is compact enough to deploy, robust when conditions change, and clear about its reasons.</p>
+      <p class="actions"><a class="btn" href="research.html">See my research</a><a class="btn quiet" href="contact.html">Get in touch</a></p>
+      {{profiles}}
+    </div>
+  </div>
+</section>
+
+<section class="wrap split">
+  <h2>About</h2>
+  <div class="prose">
+    <p>I study person re-identification and multi-object tracking at Universiti Teknologi PETRONAS in Malaysia: how to recognise the same person across cameras, outfits and time, and how to follow many people on a limited energy budget.</p>
+    <p>Before that I worked mostly on medical images. My MSc thesis introduced <a href="https://utpedia.utp.edu.my/id/eprint/33506/" class="nb">MVT-Net</a>, a lightweight and explainable network for tracing blood vessels in retinal photographs.</p>
+    <p>I am open to PhD, R&amp;D and lecturer positions in 2027, and to <a href="contact.html">research collaboration</a>.</p>
+  </div>
+</section>
+
+<section class="wrap map-section">
+  <div class="map-head">
+    <h2>{{total_word}} papers in four threads</h2>
+    <ul class="legend" aria-label="Key">
+      <li><i class="mark published"></i>{{n_published}} published</li>
+      <li><i class="mark accepted"></i>{{n_accepted}} accepted</li>
+      <li><i class="mark review"></i>{{n_review}} under review</li>
+    </ul>
+  </div>
+  {{pub_map}}
+  <p class="after"><a href="publications.html">All publications, with DOIs and BibTeX</a></p>
+</section>
+
+<section class="wrap honours">
+  <h2>Recognition and service</h2>
+  <ul>
+    <li><h3>PETRONAS Focused Recognition Award</h3><p>2026, for designing and piloting the UTP Staff CPD Dashboard</p></li>
+    <li><h3>Best Presenter Award</h3><p>IEEE ICSECS 2025, Malaysia, and IEEE ICCIA 2024, China</p></li>
+    <li><h3>Journal reviewer</h3><p>Biomedical Signal Processing and Control, Elsevier</p></li>
+  </ul>
+</section>

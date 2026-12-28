@@ -1,0 +1,16 @@
+{
+  "positions": [
+    { "when": "2026 – present", "what": "Research Scientist", "where": "Universiti Teknologi PETRONAS, Malaysia", "note": "Person re-identification and multi-object tracking." },
+    { "when": "2024 – 2026", "what": "Graduate Teaching Assistant", "where": "Universiti Teknologi PETRONAS, Malaysia" }
+  ],
+  "education": [
+    { "when": "2026", "what": "MSc (Research), Information Technology", "where": "Universiti Teknologi PETRONAS, Malaysia",
+      "note": "Thesis: <a href=\"https://utpedia.utp.edu.my/id/eprint/33506/\">MVT-Net: A Lightweight and Explainable Hybrid CNN-Transformer Framework for Retinal Vessel Segmentation</a>." },
+    { "when": "2023", "what": "BSc, Computer Science & Engineering", "where": "Stamford University Bangladesh" }
+  ],
+  "service": [
+    { "when": "Reviewer", "what": "Biomedical Signal Processing and Control", "where": "Elsevier" },
+    { "when": "Membership", "what": "Graduate Technologist", "where": "Malaysia Board of Technologists (MBOT)" }
+  ],
+  "awards": ["PETRONAS Focused Recognition Award, 2026", "Best Presenter Award, IEEE ICSECS 2025", "Best Presenter Award, IEEE ICCIA 2024"]
+}

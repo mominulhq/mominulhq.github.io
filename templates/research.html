@@ -1,0 +1,50 @@
+<header class="masthead"><div class="wrap page-head">
+  <h1>Research</h1>
+  <p>My work sits between computer vision and the limits of real deployment. I want models that run on little compute, survive a change of camera, clinic or region, and show an expert why they decided what they did.</p>
+</div></header>
+
+<section class="wrap split thread" id="reid-tracking">
+  <h2>Person re-identification and tracking</h2>
+  <div class="prose">
+    <p>This is my current work as a Research Scientist. Two papers will be presented in January 2027.</p>
+    <p>One is a diagnostic study of long-term re-identification on the AT-USTC dataset, asking what a model has really learned when people change clothes and when it meets people it has never seen. The other looks at multi-person tracking under an energy budget, with perception directed at what matters to the decision.</p>
+    {{papers_reid_tracking}}
+  </div>
+</section>
+
+<section class="wrap split thread" id="medical-imaging">
+  <h2>Retinal and medical imaging</h2>
+  <div class="prose">
+    <p id="mvt-net">My MSc thesis, <a href="https://utpedia.utp.edu.my/id/eprint/33506/">MVT-Net</a>, pairs the global context of a Transformer with the efficiency of a convolutional network to segment retinal vessels, and adds explainability so a clinician can see what drove a prediction. DAFNet-Res and ToxoSegFusion are related attention-based networks, the first for retinal vessels and the second for lesions.</p>
+    <p id="swinmednet">SwinMedNet grades diabetic retinopathy from 28 × 28 pixel images. On the five-class RetinaMNIST benchmark it reached 56.8% accuracy and 83.4% AUC. The <a href="https://github.com/mominulhq/SwinMedNet">code</a> is public.</p>
+    <p id="tta">In progress: test-time adaptation for echocardiographic segmentation on CAMUS and EchoNet-Dynamic, so that a model can adjust to a new scanner or patient group without full retraining.</p>
+    {{papers_medical_imaging}}
+  </div>
+</section>
+
+<section class="wrap split thread" id="low-light">
+  <h2>Low-light and multispectral imaging</h2>
+  <div class="prose">
+    <p id="mdaf">Night-time street footage and retinal photographs share a problem: noise hides the detail that matters. MDAF++ estimates the noise in an image and adapts its filtering to suit, with a dedicated branch that protects fine vessels. It takes about 45 ms for a 512 × 512 image, and the <a href="https://github.com/mominulhq/MADF">code</a> is public.</p>
+    <p>An earlier case study looked at segmenting people in multispectral images.</p>
+    {{papers_low_light}}
+  </div>
+</section>
+
+<section class="wrap split thread" id="applied-ml">
+  <h2>Efficient and applied learning</h2>
+  <div class="prose">
+    <p>LiteUrbanNet asks how much accuracy a small network gives up when mapping land cover from satellite images, and whether it still works when moved from cities to countryside. The <a href="https://github.com/mominulhq/LiteUrbanNet">repository</a> compares nine networks on two datasets with three seeds each, using paired bootstrap tests.</p>
+    <p>Other work covers knowledge distillation for recognising physiotherapy exercises (<a href="https://github.com/mominulhq/ConvLSTM_with_Attention_Mechanism">code</a>), decision support for online learning, and a structured review of machine learning in carbon capture (<a href="https://github.com/mominulhq/ccus-ml-review-data">review data</a>).</p>
+    {{papers_applied_ml}}
+  </div>
+  <figure id="liteurbannet">
+    <a href="/assets/img/liteurbannet-architecture.webp"><img src="/assets/img/liteurbannet-architecture-914.webp" srcset="/assets/img/liteurbannet-architecture-914.webp 914w, /assets/img/liteurbannet-architecture.webp 1831w" sizes="(max-width: 1160px) 92vw, 1080px" width="1831" height="921" loading="lazy" alt="LiteUrbanNet architecture: a satellite tile passes down a MobileNetV2 encoder and back up a decoder with scSE attention, producing a coloured land-cover map."></a>
+    <figcaption>LiteUrbanNet: a U-Net with a pretrained MobileNetV2 encoder and scSE attention in every decoder block. A satellite tile goes in on the left; a land-cover map comes out on the right.</figcaption>
+  </figure>
+</section>
+
+<section class="wrap split thread" id="software">
+  <h2>Software and projects</h2>
+  {{projects}}
+</section>

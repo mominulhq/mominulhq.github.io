@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<meta name="theme-color" content="#265e83">
+<meta name="robots" content="{{robots}}">
+<meta name="author" content="{{name}}">
+<meta property="og:type" content="{{og_type}}">
+<meta property="og:site_name" content="{{name}}">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="https://mominulhq.github.io/assets/img/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{name}}, {{role}} at {{affiliation}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{css}}">
+<script src="{{js}}" defer></script>
+{{schema}}
+</head>
+<body class="page-{{page}}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">{{name}}</a>
+    <nav aria-label="Main"><ul>{{nav}}</ul></nav>
+  </div>
+</header>
+<main id="main">
+{{main}}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p class="footer-lead"><a href="mailto:{{email}}">{{email}}</a></p>
+      <p>{{role}}, {{affiliation}}<br>{{location}}</p>
+    </div>
+    <div>
+      {{profiles}}
+      <p>© {{copyright_year}} {{name}}. Updated {{updated}}.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

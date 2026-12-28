@@ -1,0 +1,12 @@
+[
+  { "name": "Drive Dataset Fetcher", "tech": "Python", "url": "https://github.com/mominulhq/drive-dataset-fetcher",
+    "text": "Moves public datasets from Zenodo, GitHub or a direct URL to local storage or Google Drive. It resumes interrupted multi-gigabyte downloads and verifies complete files." },
+  { "name": "Mask State Classification", "tech": "PyTorch", "url": "https://github.com/mominulhq/RealTime_Face_Mask_Detection", "extra": { "label": "Model weights", "url": "https://huggingface.co/mominulhq/fmd-maskstate" },
+    "text": "A real-time pipeline that tells correctly worn, incorrectly worn and missing masks apart, and abstains when unsure. Balanced accuracy is 0.832 (95% CI 0.720–0.911), and the README documents where it fails." },
+  { "name": "CPD Learning Hours Dashboard", "tech": "Universiti Teknologi PETRONAS",
+    "text": "Live analytics on staff training hours, compliance and professional development. The pilot received a PETRONAS Focused Recognition Award in 2026." },
+  { "name": "Online Crime Reporting System", "tech": "PHP, MySQL", "url": "https://github.com/mominulhq/Online-Crime-Reporting-System",
+    "text": "Lets citizens in Bangladesh file a report online and follow it with a reference code, while officers manage cases from a dashboard. Began as a 2022 course project with Proshenjit and has since been rebuilt." },
+  { "name": "Face Recognition", "tech": "TensorFlow, Keras", "url": "https://github.com/mominulhq/Face_Recognition",
+    "text": "Capture, training and recognition scripts built for EraVend, with custom CNN, ResNet50 and VGG16 models." }
+]

@@ -1,0 +1,29 @@
+{
+  "url": "https://mominulhq.github.io/",
+  "name": "Md Mominul Haque",
+  "role": "Research Scientist",
+  "affiliation": "Universiti Teknologi PETRONAS",
+  "location": "Malaysia",
+  "email": "md_24004641@utp.edu.my",
+  "booking": "https://calendar.app.google/aagT8dMhbqpXCg9q8",
+  "updated": "2026-12-28",
+  "profiles": [
+    { "name": "Google Scholar", "url": "https://scholar.google.com/citations?user=X43nhjEAAAAJ&hl=en", "note": "Citations and full index" },
+    { "name": "ORCID", "url": "https://orcid.org/0009-0005-0596-2406", "note": "0009-0005-0596-2406" },
+    { "name": "GitHub", "url": "https://github.com/mominulhq", "note": "Research code" },
+    { "name": "ResearchGate", "url": "https://www.researchgate.net/profile/Md-Mominul-Haque-2", "note": "Academic profile" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mominulhq/", "note": "Professional profile" }
+  ],
+  "nav": [
+    { "label": "Research", "href": "research.html" },
+    { "label": "Publications", "href": "publications.html" },
+    { "label": "About", "href": "cv.html" },
+    { "label": "Contact", "href": "contact.html" }
+  ],
+  "themes": [
+    { "id": "reid-tracking", "name": "Person re-identification and tracking" },
+    { "id": "medical-imaging", "name": "Retinal and medical imaging" },
+    { "id": "low-light", "name": "Low-light and multispectral imaging" },
+    { "id": "applied-ml", "name": "Efficient and applied learning" }
+  ]
+}

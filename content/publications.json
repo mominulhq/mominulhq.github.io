@@ -1,0 +1,106 @@
+[
+  {
+    "id": "liteurbannet", "short": "LiteUrbanNet", "theme": "applied-ml", "status": "review",
+    "title": "LiteUrbanNet: A Controlled Evaluation of Lightweight Land-Cover Segmentation Under Latency Constraints and Urban–Rural Domain Shift",
+    "authors": ["M.M. Haque", "P. Sebastian", "S. Mahamad"],
+    "venue": "Frontiers in Robotics and AI", "detail": "Robot Vision and Artificial Perception",
+    "code": "https://github.com/mominulhq/LiteUrbanNet"
+  },
+  {
+    "id": "ccus-review", "short": "ML in carbon capture", "theme": "applied-ml", "status": "review",
+    "title": "Machine Learning Models in Carbon Capture, Utilisation and Storage: A Structured Review",
+    "authors": ["Asmau Iyabo Balogun", "Haylay Tsegab Gebretsadik", "M.M. Haque", "Abdullateef Balogun", "Koh Tieng Wei", "Mustafa Mahmood Dawood", "Hussain Mamman", "Jemilat Yetunde Yusuf", "Ibrahim Akinjobi Aromoye"],
+    "venue": "Chemical Engineering Journal Advances", "rank": "SJR Q1",
+    "data": "https://github.com/mominulhq/ccus-ml-review-data"
+  },
+  {
+    "id": "agentic-tracking", "short": "Energy-budgeted tracking", "theme": "reid-tracking", "status": "accepted", "year": 2027,
+    "title": "Decision-Relevant Agentic Perception for Energy-Budgeted Multi-Person Tracking",
+    "authors": ["M.M. Haque", "P. Sebastian"],
+    "venue": "15th International Conference on Green and Human Information Technology (ICGHIT 2027)",
+    "detail": "20–23 January 2027, Jakarta, Indonesia"
+  },
+  {
+    "id": "at-ustc", "short": "Long-term re-ID", "theme": "reid-tracking", "status": "accepted", "year": 2027,
+    "title": "Memorised Across Outfits, Lost on New People: A Diagnostic Study of Long-Term Person Re-Identification on AT-USTC",
+    "authors": ["M.M. Haque", "P. Sebastian", "M.F. Ahter"],
+    "venue": "2nd Innovations in Machine, Engineering and Digital Conference (IMED 2027)",
+    "detail": "25–26 January 2027, Kuala Lumpur, Malaysia"
+  },
+  {
+    "id": "mdaf", "short": "MDAF++", "theme": "low-light", "status": "published", "year": 2026,
+    "title": "Noise-Space Adaptive Multi-Domain Filtering: A Unified Framework for Low-Light Urban Surveillance and Medical Retinal Imaging",
+    "authors": ["M.M. Haque", "S. Mahamad", "S. Sulaiman", "A.O. Balogun"],
+    "venue": "Applied Research", "detail": "5(3), e70106", "rank": "SJR Q2",
+    "doi": "10.1002/appl.70106", "code": "https://github.com/mominulhq/MADF",
+    "bibtex": { "type": "article", "key": "haque2026noisespace",
+      "author": "Haque, M. M. and Mahamad, S. and Sulaiman, S. and Balogun, A. O.",
+      "journal": "Applied Research", "volume": "5", "number": "3", "pages": "e70106" }
+  },
+  {
+    "id": "toxosegfusion", "short": "ToxoSegFusion", "theme": "medical-imaging", "status": "published", "year": 2026,
+    "title": "ToxoSegFusion: Attention-enhanced Dual-backbone Neural Architecture for Retinal Lesion Segmentation",
+    "authors": ["M.M. Haque", "S. Mahamad", "S. Sulaiman", "A.O. Balogun", "H. Mamman"],
+    "venue": "IIUM Engineering Journal", "detail": "27(1), 321–347", "rank": "SJR Q3",
+    "doi": "10.31436/iiumej.v27i1.3806",
+    "bibtex": { "type": "article", "key": "haque2026toxosegfusion",
+      "title": "{ToxoSegFusion}: Attention-enhanced Dual-backbone Neural Architecture for Retinal Lesion Segmentation",
+      "author": "Haque, M. M. and Mahamad, S. and Sulaiman, S. and Balogun, A. O. and Mamman, H.",
+      "journal": "IIUM Engineering Journal", "volume": "27", "number": "1", "pages": "321--347" }
+  },
+  {
+    "id": "dafnet-res", "short": "DAFNet-Res", "theme": "medical-imaging", "status": "published", "year": 2025,
+    "title": "DAFNet-Res: A Hybrid-Attentive Decoder Network with CLAHE-Enhanced Supervision for Retinal Vessel Segmentation",
+    "authors": ["M.M. Haque", "S. Mahamad", "S. Sulaiman", "A.O. Balogun", "K. Momoh"],
+    "venue": "2025 IEEE 9th International Conference on Software Engineering & Computer Systems (ICSECS)", "detail": "326–331",
+    "award": "Best Presenter Award",
+    "doi": "10.1109/ICSECS65227.2025.11279243",
+    "bibtex": { "type": "inproceedings", "key": "haque2025dafnetres",
+      "title": "{DAFNet-Res}: A Hybrid-Attentive Decoder Network with {CLAHE}-Enhanced Supervision for Retinal Vessel Segmentation",
+      "author": "Haque, M. M. and Mahamad, S. and Sulaiman, S. and Balogun, A. O. and Momoh, K.",
+      "booktitle": "2025 IEEE 9th International Conference on Software Engineering \\& Computer Systems (ICSECS)", "pages": "326--331" }
+  },
+  {
+    "id": "decision-support", "short": "AI for online learning", "theme": "applied-ml", "status": "published", "year": 2025,
+    "title": "Technical Review: Architecting an AI-Driven Decision Support System for Enhanced Online Learning and Assessment",
+    "authors": ["S. Mahamad", "Y.H. Chin", "N.I.N. Zulmuksah", "M.M. Haque", "M. Shaheen", "K. Nisar"],
+    "venue": "Future Internet", "detail": "17(9), 383", "rank": "SJR Q1",
+    "doi": "10.3390/fi17090383",
+    "bibtex": { "type": "article", "key": "mahamad2025technicalreview",
+      "title": "Technical Review: Architecting an {AI}-Driven Decision Support System for Enhanced Online Learning and Assessment",
+      "author": "Mahamad, S. and Chin, Y. H. and Zulmuksah, N. I. N. and Haque, M. M. and Shaheen, M. and Nisar, K.",
+      "journal": "Future Internet", "volume": "17", "number": "9", "pages": "383" }
+  },
+  {
+    "id": "multispectral", "short": "Multispectral segmentation", "theme": "low-light", "status": "published", "year": 2024,
+    "title": "A Case Study of Human Segmentation in Multispectral Imaging",
+    "authors": ["M.M. Haque", "M. Al-Mukhtar", "M.S. Islam", "A.A. Kamara", "M.H. Nirob"],
+    "venue": "2024 IEEE 9th International Conference on Computational Intelligence and Applications (ICCIA)", "detail": "155–160",
+    "award": "Best Presenter Award",
+    "doi": "10.1109/ICCIA62557.2024.10719107",
+    "bibtex": { "type": "inproceedings", "key": "haque2024multispectral",
+      "author": "Haque, M. M. and Al-Mukhtar, M. and Islam, M. S. and Kamara, A. A. and Nirob, M. H.",
+      "booktitle": "2024 IEEE 9th International Conference on Computational Intelligence and Applications (ICCIA)", "pages": "155--160" }
+  },
+  {
+    "id": "swinmednet", "short": "SwinMedNet", "theme": "medical-imaging", "status": "published", "year": 2024,
+    "title": "SwinMedNet: Leveraging Swin Transformer for Robust Diabetic Retinopathy Classification from the RetinaMNIST2D Dataset",
+    "authors": ["M.M. Haque", "S. Akter", "A.F. Ashrafi"],
+    "venue": "2024 6th International Conference on Electrical Engineering and Information & Communication Technology (ICEEICT)", "detail": "1286–1291",
+    "doi": "10.1109/ICEEICT62016.2024.10534544", "code": "https://github.com/mominulhq/SwinMedNet",
+    "bibtex": { "type": "inproceedings", "key": "haque2024swinmednet",
+      "title": "{SwinMedNet}: Leveraging Swin Transformer for Robust Diabetic Retinopathy Classification from the {RetinaMNIST2D} Dataset",
+      "author": "Haque, M. M. and Akter, S. and Ashrafi, A. F.",
+      "booktitle": "2024 6th International Conference on Electrical Engineering and Information \\& Communication Technology (ICEEICT)", "pages": "1286--1291" }
+  },
+  {
+    "id": "physiotherapy", "short": "Exercise recognition", "theme": "applied-ml", "status": "published", "year": 2023,
+    "title": "Physiotherapy Exercise Classification by Exploring Knowledge Distillation with Attention Modules",
+    "authors": ["M. Hossain", "S.B. Siraj", "M.M. Haque", "G. Song", "B. Ryu", "M.T.B. Iqbal"],
+    "venue": "2023 International Conference on Next-Generation Computing, IoT and Machine Learning (NCIM)", "detail": "1–11",
+    "doi": "10.1109/NCIM59001.2023.10212747", "code": "https://github.com/mominulhq/ConvLSTM_with_Attention_Mechanism",
+    "bibtex": { "type": "inproceedings", "key": "hossain2023physiotherapy",
+      "author": "Hossain, M. and Siraj, S. B. and Haque, M. M. and Song, G. and Ryu, B. and Iqbal, M. T. B.",
+      "booktitle": "2023 International Conference on Next-Generation Computing, IoT and Machine Learning (NCIM)", "pages": "1--11" }
+  }
+]
